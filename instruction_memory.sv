@@ -1,0 +1,1 @@
+module instruction_memory #(parameter ADDR_WIDTH=32,DEPTH=256)(input logic [ADDR_WIDTH-1:0] pc_addr,output logic [31:0] instruction); logic [31:0] mem[0:DEPTH-1]; initial begin mem[0]=32'h002082B3; mem[1]=32'h40328333; mem[2]=32'h00428393; mem[3]=32'h00032403; mem[4]=32'h00832023; mem[5]=32'h00628463; end assign instruction=mem[pc_addr[ADDR_WIDTH-1:2]]; endmodule
